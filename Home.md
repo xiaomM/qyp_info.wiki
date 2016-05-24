@@ -4,6 +4,10 @@
 
 * 后端git地址： https://github.com/nothingismao/qyp-service.git
 * 前段git地址：https://github.com/datou0412/qyp-portal
+* 服务器登录办法 ssh 182.92.105.100 -l qyp_pub
+* http://www.qiongyoupai.com:3002/
+* 后台服务启动/home/qyp_pub/qyp-service/start.sh
+
 
 ***
 * 1.0版本demo地址：https://modao.cc/app/9efce55c084d0d9edd48c751f9a1ea1b5630a34f
