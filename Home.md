@@ -2,11 +2,11 @@
 
 ***
 
-后端git地址： https://github.com/nothingismao/qyp-service.git
-前段git地址：https://github.com/datou0412/qyp-portal
+* 后端git地址： https://github.com/nothingismao/qyp-service.git
+* 前段git地址：https://github.com/datou0412/qyp-portal
 
 ***
-1.0版本demo地址：https://modao.cc/app/9efce55c084d0d9edd48c751f9a1ea1b5630a34f
+* 1.0版本demo地址：https://modao.cc/app/9efce55c084d0d9edd48c751f9a1ea1b5630a34f
 ***
 0.1版本存在的问题：
 * 新建活动页面 http://www.qiongyoupai.com:3002/activity/new   
