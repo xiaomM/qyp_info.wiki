@@ -5,6 +5,8 @@
 * 后端git地址： https://github.com/nothingismao/qyp-service.git
 * 前段git地址：https://github.com/datou0412/qyp-portal
 * 服务器登录办法 ssh 182.92.105.100 -l qyp_pub
+* 服务器mysql mysql -u root -p
+* 服务器mysql mongo 182.92.105.100
 * http://www.qiongyoupai.com:3002/
 * 后台服务启动/home/qyp_pub/qyp-service/start.sh
 
